@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>阿米嘎嘎 AMIGAGA — 官网设计方案（五套）</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: #0a0b0e;
+      color: #fff;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 72px 24px 80px; }
+    .crumb { font-size: 12px; color: #8b93a1; letter-spacing: .08em; text-transform: uppercase; }
+    .crumb a { color: #8b93a1; text-decoration: none; }
+    .crumb a:hover { color: #fff; }
+    h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 700; margin-top: 14px; letter-spacing: -0.02em; }
+    .sub { margin-top: 12px; color: #9aa3b2; font-size: 15px; line-height: 1.7; max-width: 640px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 40px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: rgba(255,255,255,0.035);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px;
+      padding: 24px;
+      transition: transform .25s cubic-bezier(.22,1,.36,1), border-color .25s, background .25s;
+    }
+    a.card:hover { transform: translateY(-3px); border-color: rgba(255,255,255,0.28); background: rgba(255,255,255,0.06); }
+    .num { font-size: 12px; font-weight: 600; letter-spacing: .12em; color: #60a5fa; }
+    .card h2 { font-size: 19px; font-weight: 600; margin-top: 10px; }
+    .card p { font-size: 13px; line-height: 1.7; color: #9aa3b2; margin-top: 10px; }
+    .go { margin-top: 18px; font-size: 12px; color: #e4e4e7; display: inline-flex; align-items: center; gap: 6px; }
+    .go span { transition: transform .2s; }
+    a.card:hover .go span { transform: translateX(3px); }
+    .extra { margin-top: 48px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.09); display: flex; flex-wrap: wrap; gap: 12px; }
+    a.pill {
+      text-decoration: none; color: #d4d4d8; font-size: 13px;
+      padding: 9px 18px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.16);
+      transition: background .2s, color .2s, border-color .2s;
+    }
+    a.pill:hover { background: #fff; color: #09090b; border-color: #fff; }
+    footer { margin-top: 56px; font-size: 12px; color: #5b6472; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../index.html">← 返回 AMIGAGA 官网</a></div>
+    <h1>阿米嘎嘎官网 · 五套设计方案</h1>
+    <p class="sub">同一份内容与数据，五种版式与视觉语言。点击任意方案可查看完整页面。</p>
+
+    <div class="grid">
+      <a class="card" href="1-bento.html">
+        <div class="num">方案一</div>
+        <h2>Bento 极客网格</h2>
+        <p>适合突出“产品矩阵 + 科研硬核数据 + 仿真可视化”，视觉密度高且现代感强。</p>
+        <div class="go">查看方案 <span>→</span></div>
+      </a>
+      <a class="card" href="2-sidebar.html">
+        <div class="num">方案二</div>
+        <h2>科研侧边栏文档</h2>
+        <p>左侧固定目录 + 右侧技术白皮书流式排版，最容易赢得高校教授与工程师信任。</p>
+        <div class="go">查看方案 <span>→</span></div>
+      </a>
+      <a class="card" href="3-editorial.html">
+        <div class="num">方案三</div>
+        <h2>旗舰发布会画卷</h2>
+        <p>全宽大图交错叙事 + 极致留白，呈现大疆/苹果级品牌高级感与使命感。</p>
+        <div class="go">查看方案 <span>→</span></div>
+      </a>
+      <a class="card" href="4-swiss.html">
+        <div class="num">方案四</div>
+        <h2>浅色精密工业</h2>
+        <p>纯净白底配精细网格线与对比参数表，给人极度严谨、透明、可靠的硬件制造印象。</p>
+        <div class="go">查看方案 <span>→</span></div>
+      </a>
+      <a class="card" href="5-cockpit.html">
+        <div class="num">方案五</div>
+        <h2>具身智能驾驶舱</h2>
+        <p>首屏即展示“硬件矩阵 + 实时仿真曲线”双核驾驶舱，赛博科技感最强。</p>
+        <div class="go">查看方案 <span>→</span></div>
+      </a>
+    </div>
+
+    <div class="extra">
+      <a class="pill" href="../index.html">官网首页（大疆风格）</a>
+      <a class="pill" href="../solution-center.html">具身智能现场方案中心</a>
+    </div>
+
+    <footer>深圳阿米嘎嘎科技有限公司</footer>
+  </div>
+</body>
+</html>
